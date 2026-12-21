@@ -220,7 +220,7 @@ if (hasG && !reduce) {
   /* رسم المسارات */
   const draw = p => { const l = p.getTotalLength(); gsap.set(p, { strokeDasharray: l, strokeDashoffset: l }); return l; };
 
-  $$('.ctaArrow,#ctaArrow').forEach(ca => { draw(ca); gsap.to(ca, { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: ca.closest('.cta'), start: 'top 85%', end: 'center 50%', scrub: true } }); });
+  $$('.cta .arrow').forEach(a => gsap.from(a, { yPercent: 25, ease: 'none', scrollTrigger: { trigger: a.closest('.cta'), start: 'top 90%', end: 'center 45%', scrub: true } }));
   if (page === 'inner') {
     gsap.from('.phero [data-in]', { y: 30, opacity: 0, duration: 1.1, stagger: .1, ease: 'expo.out', delay: 1.05 });
     $$('.srow .media .ph, .story .stack .ph').forEach(p => gsap.fromTo(p, { clipPath: 'inset(12% 8% 12% 8% round 24px)' }, { clipPath: 'inset(0% 0% 0% 0% round 24px)', ease: 'none', scrollTrigger: { trigger: p, start: 'top 95%', end: 'top 50%', scrub: true } }));

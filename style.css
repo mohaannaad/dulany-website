@@ -136,7 +136,7 @@ body.menu .burger span:last-child{transform:translateY(-3px) rotate(-45deg)}
 .cta h2{font-size:clamp(28px,3.4vw,42px);line-height:1.4;max-width:18ch}
 .cta p{color:#B9CBD1;margin-top:18px;max-width:46ch}
 .cta .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.cta .arrow{justify-self:center;width:min(240px,60vw);color:var(--gold)}
+.cta .arrow{justify-self:center;width:min(200px,50vw);height:auto;opacity:.22}
 .cta::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(242,177,101,.22),transparent 65%);inset-inline-start:-160px;top:-200px}
 @media(max-width:760px){.cta{grid-template-columns:1fr}.cta .arrow{display:none}}
 
