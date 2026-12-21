@@ -63,11 +63,12 @@ p{margin:0}
 .burger{display:none;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line-d);background:none;color:#fff;cursor:pointer;margin-inline-start:auto}
 .burger span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto;transition:transform .4s var(--ease)}
 @media(max-width:1180px){.nav{display:none}.burger{display:block}.hdr .btn{display:none}}
-.drawer{position:fixed;inset:0;z-index:49;background:var(--navy);display:flex;flex-direction:column;justify-content:center;padding:100px max(8vw,24px) 40px;gap:6px;clip-path:circle(0 at 10% 5%);transition:clip-path .8s var(--ease);visibility:hidden}
+.drawer{position:fixed;inset:0;z-index:49;background:var(--navy);display:flex;flex-direction:column;justify-content:flex-start;padding:110px max(6vw,22px) 40px;gap:0;clip-path:circle(0 at 10% 5%);transition:clip-path .8s var(--ease);visibility:hidden}
 .drawer.open{clip-path:circle(150% at 10% 5%);visibility:visible}
-.drawer a{font:700 clamp(28px,7vw,40px)/1.5 var(--fh);color:#fff}
+.drawer a{font:600 clamp(18px,4.8vw,22px)/1 var(--fh);color:#fff;padding:14px 0;border-bottom:1px solid var(--line-d)}
+.drawer a.btn{border:0;padding:0 26px;color:var(--navy)}
 .drawer a:hover{color:var(--gold)}
-.drawer .btn{margin-top:24px;align-self:flex-start;font-size:17px}
+.drawer .btn{margin-top:28px;align-self:stretch;justify-content:center;font-size:16px}
 body.menu .burger span:first-child{transform:translateY(3px) rotate(45deg)}
 body.menu .burger span:last-child{transform:translateY(-3px) rotate(-45deg)}
 
